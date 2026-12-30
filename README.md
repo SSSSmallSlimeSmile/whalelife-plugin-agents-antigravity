@@ -5,7 +5,7 @@
 > 装上父插件 `agents` 之后，这个目录落在 `plugins/agents/sub/antigravity/`，宿主里的 id 就是 `agents/antigravity`。
 
 ## 怎么装
-1. 先装父插件「无头代理」（`whalife-plugin-agents`，注意真实名字以父仓 README 为准）。
+1. 先装父插件「无头代理」（`whalelife-plugin-agents`，注意真实名字以父仓 README 为准）。
 2. 再把这个仓库装成子插件（安装 id 写 `agents/antigravity`，落到 `plugins/agents/sub/antigravity/`）。
 3. 重新加载 `agents`，在「无头代理」页里能看到「无头 Antigravity」那张卡。
 
